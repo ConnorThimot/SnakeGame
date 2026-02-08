@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"org.example","l":"GameFrame"},{"p":"org.example","l":"GamePanel"},{"p":"org.example","l":"GamePanel.MyKeyAdapter"},{"p":"org.example","l":"SnakeGame"}];updateSearchResults();
